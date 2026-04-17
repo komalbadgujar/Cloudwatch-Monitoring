@@ -24,7 +24,7 @@ It also includes setting up **CloudWatch Alarms** to trigger notifications when 
 
 ## 🏗️ Architecture
 
-EC2 Instance → CloudWatch Agent → CloudWatch Metrics → CloudWatch Alarms → Notifications (SNS)
+![Architecture ](images/Architecture-diagram.png)
 
 ---
 
@@ -174,11 +174,11 @@ stress --vm 2 --vm-bytes 256M --timeout 120
 
 #### 📧 Email Notification
 
-![CPU Email Alert](image/cpu-email.png)
+![CPU Email Alert](images/cpu-email.png)
 
 #### 📊 Dashboard View
 
-<img src="images/cpu-dashboard.png" width="600"/>
+![CPU Alarm](images/CPU-alarm.png)
 
 ---
 
@@ -186,11 +186,11 @@ stress --vm 2 --vm-bytes 256M --timeout 120
 
 #### 📧 Email Notification
 
-<img src="images/memory-email.png" width="600"/>
+![Memory Email Alert](images/memory_email.png)
 
 #### 📊 Dashboard View
 
-<img src="images/memory-dashboard.png" width="600"/>
+![Memory Alarm](images/Memory_alarm.png)
 
 ---
 
@@ -198,11 +198,10 @@ stress --vm 2 --vm-bytes 256M --timeout 120
 
 #### 📧 Email Notification
 
-<img src="images/disk-email.png" width="600"/>
+![Disk Email Alert](images/disk_mail.png)
 
 #### 📊 Dashboard View
-
-<img src="images/disk-dashboard.png" width="600"/>
+![Disk Alarm](images/disk_alarm.png)
 
 
 ## ⏱ Expected Behavior
